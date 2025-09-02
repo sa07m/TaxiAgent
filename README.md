@@ -1,6 +1,4 @@
-# Reinforcement-Learning-Projects
 
-Tried different reinforcement learning algorithms to train different agents.
 
 <h2>1- Autonumus Taxi Agent:</h2>
 
